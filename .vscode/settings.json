@@ -29,6 +29,7 @@
       "name": "latexmk_xelatex",
       "command": "latexmk",
       "args": [
+        "-gg",
         "-xelatex",
         "-interaction=nonstopmode",
         "-halt-on-error",

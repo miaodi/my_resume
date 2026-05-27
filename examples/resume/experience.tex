@@ -10,69 +10,64 @@
 \begin{cventries}
 
   %---------------------------------------------------------
+
   \cventry
-    {Senior R \& D Engineer} % Job title
+    {Staff R\&D Engineer} % Job title
     {Synopsys} % Organization
-    {Mountain View, CA} % Location
-    {Oce. 2019 - Now} % Date(s)
+    {} % Location
+    {2019 - Present} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Develop mesh algorithm for modeling 3D-NAND structure}
-        \item {Develop buckling analysis module for Sentaurus TCAD}
+        \item[] {\textbf{Sparse Solvers / Numerical Performance Optimization}}
+          \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+            \item {Introduced CUDA-based in-house iterative solver technology into production FVM diffusion simulation workflows.}
+            \item {Implemented GMRES, BiCGSTAB, and CG solvers for large sparse linear systems.}
+            \item {Developed matrix reordering/scaling, parallel ILU(k) symbolic factorization, preconditioner pruning, and incomplete Cholesky preconditioning.}
+            \item {Accelerated sparse solver preprocessing by fusing matrix, RHS, and initial-guess scaling/permutation operations into a single pass.}
+            \item {Refactored legacy solver infrastructure to improve maintainability, reduce code duplication, and enable future performance optimization.}
+            \item {Improved solver robustness for nonlinear simulations through stabilization, scaling, and preconditioner design.}
+          \end{itemize}
+        \item[] {\textbf{Nonlinear FEM / PDE Simulation}}
+          \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+            \item {Implemented nonlinear large-deformation analysis for production finite element workflows.}
+            \item {Implemented linear and nonlinear buckling analysis for structural simulation applications.}
+            \item {Maintained and debugged plasticity material models, improving robustness of nonlinear material simulations.}
+            \item {Improved cracking model robustness using arc-length continuation and numerical damping.}
+            \item {Improved global FEM matrix assembly performance through OpenMP-based parallelization.}
+          \end{itemize}
+        \item[] {\textbf{Model Order Reduction / Thermal Analysis}}
+          \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+            \item {Implemented linear FEM thermal analysis.}
+            \item {Implemented model order reduction algorithms to accelerate FEM simulations by reducing system size while maintaining accuracy.}
+          \end{itemize}
       \end{cvitems}
     }
+
 %---------------------------------------------------------
+
   \cventry
-    {Intern} % Job title
+    {Software Engineering Intern} % Job title
     {Coreform LLC} % Organization
-    {Orem, UT} % Location
-    {Apr. 2019 - Aug. 2019} % Date(s)
+    {} % Location
+    {2019} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Implemented a phase-field approach to predict the propagation of fracture in finite element analysis. (Funded by Honda)}
-        \item {Develop reparameterization and meshing algorithms to translate unstructured meshes to quad meshes. (Funded by Honeywell)}
+        \item {Implemented phase-field-based fracture capabilities in finite element analysis software.}
+        \item {Developed meshing and reparameterization tools for production engineering simulation workflows.}
       \end{cvitems}
     }
 
 %---------------------------------------------------------
-  \cventry
-    {Research Assistant} % Job title
-    {Brigham Young University} % Organization
-    {Provo, UT} % Location
-    {Sep. 2017 - Aug. 2019} % Date(s)
-    {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Developed and mathematically verified a patch coupling algorithm for higher order PDEs.}
-        \item {Developed a patch coupling algorithm for Kirchhoff-Love shell for small and large deformations.}
-        \item {Developed a GUI for the finite element solver based on Qt and OpenSceneGraph libraries, the GUI allows editing simple 2D geometries, selecting \& specifying boundary conditions.}
-      \end{cvitems}
-    }
 
-%---------------------------------------------------------
   \cventry
-    {Research Assistant} % Job title
-    {North Carolina State University} % Organization
-    {Raleigh, NC} % Location
-    {Jan. 2015 - Aug. 2017} % Date(s)
+    {Graduate Researcher} % Job title
+    {North Carolina State University \& Brigham Young University} % Organization
+    {} % Location
+    {2012 - 2019} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Developed a C++ based finite element solver, utilized stl thread library to parallel the assembly process. This solver is extensively utilized in my research.}
-        \item {Developed a localized strain projection approach to alleviate shear locking in Timoshenko beam and volumetric locking in nearly compressible linear elasticity. }
-        \item {Developed an efficient and accurate quadrature rule for wave propagation problem and presented work at IGA 2016 conference. }
-      \end{cvitems}
-    }
-
-%---------------------------------------------------------
-  \cventry
-    {Teaching Assistant/Leacturer} % Job title
-    {North Carolina State University} % Organization
-    {Raleigh, NC} % Location
-    {Jan. 2013 - Dec. 2014} % Date(s)
-    {
-      \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Selected as teaching assistant for Statics, Material Mechanics and Fracture.}
-        \item {Designed course materials including homeworks and exams.}
-        \item {Instructor for Material Mechanics during summer sessions.}
+        \item {Developed C++ finite element solvers for nonlinear mechanics, isogeometric analysis, locking-free formulations, and domain decomposition methods.}
+        \item {Implemented parallel FEM assembly and numerical methods for large-scale PDE simulation.}
       \end{cvitems}
     }
 

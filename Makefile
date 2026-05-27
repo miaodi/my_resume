@@ -2,6 +2,7 @@
 
 LATEXMK = latexmk
 LATEXMK_FLAGS = -xelatex -interaction=nonstopmode -halt-on-error -outdir=$(EXAMPLES_DIR)
+RESUME_LATEXMK_FLAGS = -gg $(LATEXMK_FLAGS)
 EXAMPLES_DIR = examples
 RESUME_DIR = examples/resume
 CV_DIR = examples/cv
@@ -18,7 +19,7 @@ cv.pdf: $(EXAMPLES_DIR)/cv.pdf
 coverletter.pdf: $(EXAMPLES_DIR)/coverletter.pdf
 
 $(EXAMPLES_DIR)/resume.pdf: $(EXAMPLES_DIR)/resume.tex $(RESUME_SRCS) $(RESUME_BIBS)
-	$(LATEXMK) $(LATEXMK_FLAGS) $<
+	$(LATEXMK) $(RESUME_LATEXMK_FLAGS) $<
 
 $(EXAMPLES_DIR)/cv.pdf: $(EXAMPLES_DIR)/cv.tex $(CV_SRCS)
 	$(LATEXMK) $(LATEXMK_FLAGS) $<
