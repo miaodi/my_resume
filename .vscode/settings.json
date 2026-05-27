@@ -1,0 +1,41 @@
+{
+  "latex-workshop.latex.outDir": "%DIR%",
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Make: resume.pdf",
+      "tools": [
+        "make_resume_pdf"
+      ]
+    },
+    {
+      "name": "latexmk: XeLaTeX current root",
+      "tools": [
+        "latexmk_xelatex"
+      ]
+    }
+  ],
+  "latex-workshop.latex.tools": [
+    {
+      "name": "make_resume_pdf",
+      "command": "make",
+      "args": [
+        "-C",
+        "%WORKSPACE_FOLDER%",
+        "resume.pdf"
+      ]
+    },
+    {
+      "name": "latexmk_xelatex",
+      "command": "latexmk",
+      "args": [
+        "-xelatex",
+        "-interaction=nonstopmode",
+        "-halt-on-error",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab"
+}

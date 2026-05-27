@@ -18,20 +18,21 @@
 % CONFIGURATIONS
 %-------------------------------------------------------------------------------
 % A4 paper size by default, use 'letterpaper' for US letter
-\documentclass[11pt, a4paper]{awesome-cv}
+\documentclass[16pt, a4paper]{awesome-cv}
+
+\usepackage{bibentry}
 
 % Configure page margins with geometry
 \geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
 
 % Specify the location of the included fonts
 \fontdir[fonts/]
-
 % Color for highlights
 % Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
 %                 awesome-nephritis, awesome-concrete, awesome-darknight
 \colorlet{awesome}{awesome-red}
 % Uncomment if you would like to specify your own color
-% \definecolor{awesome}{HTML}{CA63A8}
+\definecolor{awesome}{HTML}{6f9fd8}
 
 % Colors for text
 % Uncomment if you would like to specify your own color
@@ -46,22 +47,34 @@
 % If you would like to change the social information separator from a pipe (|) to something else
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
+% font size for different elements
+% Uncomment if you would like to change the font size
+\sizesection{18pt}
+\sizesubsection{15pt}
+\sizeentrytitle{12pt}
+\sizeentryposition{10pt}
+\sizeentrydate{9pt}
+\sizeentrylocation{12pt}
+\sizedescription{11pt}
 
+% line stretch
+% Uncomment if you would like to change the line stretch
+% \stretchdescription{1.2}
 %-------------------------------------------------------------------------------
 %	PERSONAL INFORMATION
 %	Comment any of the lines below if they are not required
 %-------------------------------------------------------------------------------
 % Available options: circle|rectangle,edge/noedge,left/right
 % \photo[rectangle,edge,right]{./examples/profile}
-\name{Byungjin}{Park}
-\position{Software Architect{\enskip\cdotp\enskip}Security Expert}
-\address{42-8, Bangbae-ro 15-gil, Seocho-gu, Seoul, 00681, Rep. of KOREA}
+\name{Di}{Miao}
+% \position{Software Architect{\enskip\cdotp\enskip}Security Expert}
+\address{1 Vista Montaña, San Jose, CA, 95134}
 
-\mobile{(+82) 10-9030-1843}
-\email{posquit0.bj@gmail.com}
-\homepage{www.posquit0.com}
-\github{posquit0}
-\linkedin{posquit0}
+\mobile{919-348-3226}
+\email{miaodi1987@gmail.com}
+\homepage{miaodi.github.io}
+\github{miaodi}
+% \linkedin{posquit0}
 % \gitlab{gitlab-id}
 % \stackoverflow{SO-id}{SO-name}
 % \twitter{@twit}
@@ -73,12 +86,15 @@
 % \googlescholar{googlescholar-id}{}
 % \extrainfo{extra informations}
 
-\quote{``Be the change that you want to see in the world."}
+% \quote{``Be the change that you want to see in the world."}
 
+%-------------------------------------------------------------------------------
+%	BIBLIOGRAPHY
+%-------------------------------------------------------------------------------
+\addbibresource{resume/mybibfile.bib}
 
 %-------------------------------------------------------------------------------
 \begin{document}
-
 % Print the header with above personal informations
 % Give optional argument to change alignment(C: center, L: left, R: right)
 \makecvheader[C]
@@ -87,7 +103,7 @@
 % Leave any of these blank if they are not needed
 \makecvfooter
   {\today}
-  {Byungjin Park~~~·~~~Résumé}
+  {Di Miao~~~·~~~Résumé}
   {\thepage}
 
 
@@ -96,14 +112,12 @@
 %	Each section is imported separately, open each file in turn to modify content
 %-------------------------------------------------------------------------------
 \input{resume/summary.tex}
+\input{resume/skills.tex}
+\input{resume/education.tex}
 \input{resume/experience.tex}
 \input{resume/honors.tex}
 \input{resume/presentation.tex}
-\input{resume/writing.tex}
-\input{resume/committees.tex}
-\input{resume/education.tex}
-\input{resume/extracurricular.tex}
-
+\input{resume/publications.tex}
 
 %-------------------------------------------------------------------------------
 \end{document}

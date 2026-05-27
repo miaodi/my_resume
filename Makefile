@@ -1,22 +1,30 @@
-.PHONY: examples
+.PHONY: examples resume.pdf cv.pdf coverletter.pdf clean
 
-CC = xelatex
+LATEXMK = latexmk
+LATEXMK_FLAGS = -xelatex -interaction=nonstopmode -halt-on-error -outdir=$(EXAMPLES_DIR)
 EXAMPLES_DIR = examples
 RESUME_DIR = examples/resume
 CV_DIR = examples/cv
 RESUME_SRCS = $(shell find $(RESUME_DIR) -name '*.tex')
 CV_SRCS = $(shell find $(CV_DIR) -name '*.tex')
+RESUME_BIBS = $(shell find $(RESUME_DIR) -name '*.bib')
 
-examples: $(foreach x, coverletter cv resume, $x.pdf)
+examples: $(foreach x, coverletter cv resume, $(EXAMPLES_DIR)/$x.pdf)
 
-resume.pdf: $(EXAMPLES_DIR)/resume.tex $(RESUME_SRCS)
-	$(CC) -output-directory=$(EXAMPLES_DIR) $<
+resume.pdf: $(EXAMPLES_DIR)/resume.pdf
 
-cv.pdf: $(EXAMPLES_DIR)/cv.tex $(CV_SRCS)
-	$(CC) -output-directory=$(EXAMPLES_DIR) $<
+cv.pdf: $(EXAMPLES_DIR)/cv.pdf
 
-coverletter.pdf: $(EXAMPLES_DIR)/coverletter.tex
-	$(CC) -output-directory=$(EXAMPLES_DIR) $<
+coverletter.pdf: $(EXAMPLES_DIR)/coverletter.pdf
+
+$(EXAMPLES_DIR)/resume.pdf: $(EXAMPLES_DIR)/resume.tex $(RESUME_SRCS) $(RESUME_BIBS)
+	$(LATEXMK) $(LATEXMK_FLAGS) $<
+
+$(EXAMPLES_DIR)/cv.pdf: $(EXAMPLES_DIR)/cv.tex $(CV_SRCS)
+	$(LATEXMK) $(LATEXMK_FLAGS) $<
+
+$(EXAMPLES_DIR)/coverletter.pdf: $(EXAMPLES_DIR)/coverletter.tex
+	$(LATEXMK) $(LATEXMK_FLAGS) $<
 
 clean:
-	rm -rf $(EXAMPLES_DIR)/*.pdf
+	$(LATEXMK) -c -outdir=$(EXAMPLES_DIR) $(EXAMPLES_DIR)/coverletter.tex $(EXAMPLES_DIR)/cv.tex $(EXAMPLES_DIR)/resume.tex

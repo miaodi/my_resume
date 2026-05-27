@@ -5,13 +5,24 @@
 *.log
 *.lot
 *.fls
+*.fdb_latexmk
 *.out
 *.toc
+*.synctex.gz
+*.synctex(busy)
+*.bcf
+*.bbl
+*.blg
+*.run.xml
 
 ## Intermediate documents:
 *.dvi
+*.xdv
 *-converted-to.*
-<<<<<<< HEAD
+
+## Generated PDFs:
+examples/*.pdf
+!examples/resume.pdf
 
 ### Editor ###
 ## Vim & Emacs temp files:
@@ -22,3 +33,5 @@
 ## Mac OS X metadata files:
 *.DS_Store
 
+### File-sync conflict artifacts ###
+*conflicted copy*
