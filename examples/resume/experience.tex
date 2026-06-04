@@ -18,27 +18,24 @@
     {2019 - Present} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item[] {\textbf{Sparse Solvers / Numerical Performance Optimization}}
+        \item[] {\textbf{Numerical Linear Algebra / Solver Performance}}
           \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
+            \item {Developed and maintained production C++ numerical solver infrastructure for FEM/FVM PDE simulation workflows.}
             \item {Introduced CUDA-based in-house iterative solver technology into production FVM diffusion simulation workflows.}
             \item {Implemented GMRES, BiCGSTAB, and CG solvers for large sparse linear systems.}
-            \item {Developed matrix reordering/scaling, parallel ILU(k) symbolic factorization, preconditioner pruning, and incomplete Cholesky preconditioning.}
-            \item {Accelerated sparse solver preprocessing by fusing matrix, RHS, and initial-guess scaling/permutation operations into a single pass.}
-            \item {Refactored legacy solver infrastructure to improve maintainability, reduce code duplication, and enable future performance optimization.}
-            \item {Improved solver robustness for nonlinear simulations through stabilization, scaling, and preconditioner design.}
+            \item {Developed matrix scaling/reordering, parallel ILU(k) symbolic factorization, preconditioner pruning, and incomplete Cholesky preconditioning.}
+            \item {Accelerated solver preprocessing by fusing matrix, RHS, and initial-guess scaling/permutation into a single pass.}
+            \item {Refactored legacy solver infrastructure to improve maintainability, reduce code duplication, and support future performance optimization.}
           \end{itemize}
         \item[] {\textbf{Nonlinear FEM / PDE Simulation}}
           \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
-            \item {Implemented nonlinear large-deformation analysis for production finite element workflows.}
-            \item {Implemented linear and nonlinear buckling analysis for structural simulation applications.}
-            \item {Maintained and debugged plasticity material models, improving robustness of nonlinear material simulations.}
-            \item {Improved cracking model robustness using arc-length continuation and numerical damping.}
+            \item {Implemented nonlinear large-deformation and buckling analysis, including ARPACK/SLEPc sparse eigensolver workflows.}
+            \item {Improved nonlinear simulation robustness through stabilization, scaling, preconditioner design, arc-length continuation, and numerical damping.}
             \item {Improved global FEM matrix assembly performance through OpenMP-based parallelization.}
           \end{itemize}
         \item[] {\textbf{Model Order Reduction / Thermal Analysis}}
           \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
-            \item {Implemented linear FEM thermal analysis.}
-            \item {Implemented model order reduction algorithms to accelerate FEM simulations by reducing system size while maintaining accuracy.}
+            \item {Implemented FEM thermal analysis and model order reduction using sparse eigensolvers and spectral transformations to extract targeted eigenpairs.}
           \end{itemize}
       \end{cvitems}
     }
@@ -52,8 +49,7 @@
     {2019} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Implemented phase-field-based fracture capabilities in finite element analysis software.}
-        \item {Developed meshing and reparameterization tools for production engineering simulation workflows.}
+        \item {Implemented phase-field fracture capabilities, meshing tools, and reparameterization tools for production engineering simulation workflows.}
       \end{cvitems}
     }
 
@@ -66,8 +62,7 @@
     {2012 - 2019} % Date(s)
     {
       \begin{cvitems} % Description(s) of tasks/responsibilities
-        \item {Developed C++ finite element solvers for nonlinear mechanics, isogeometric analysis, locking-free formulations, and domain decomposition methods.}
-        \item {Implemented parallel FEM assembly and numerical methods for large-scale PDE simulation.}
+        \item {Developed C++ finite element solvers and parallel assembly methods for nonlinear mechanics, isogeometric analysis, locking-free formulations, and domain decomposition.}
       \end{cvitems}
     }
 
